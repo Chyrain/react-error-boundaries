@@ -1,3 +1,5 @@
+
+
 # react-error-boundaries
 
 [![version](https://img.shields.io/npm/v/react-error-boundaries.svg?style=flat-square)](http://npm.im/react-popconfirm)
@@ -142,7 +144,7 @@ const yourErrorHandlerDecorator = withErrorHandler(
 );
 
 @yourErrorHandlerDecorator
-class YourComponent extends React.component {
+class YourComponent extends React.Component {
     //......
 }
 ReactDOM.render(<YourComponent onError={onError} />, document.getElementById('root'));
